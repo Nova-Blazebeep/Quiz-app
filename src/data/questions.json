@@ -1,0 +1,59 @@
+[
+    {
+        "id": 1,
+        "question": "React is mainly used for?",
+        "options": [
+            "Styling",
+            "Mobile Apps",
+            "Building UI",
+            "None"
+        ],
+        "answer": "Building UI"
+    },
+    {
+        "id": 2,
+        "question": "Which hook is used for state?",
+        "options": [
+            "useEffect",
+            "useState",
+            "useMemo",
+            "useContext"
+        ],
+        "answer": "useState"
+    },
+    {
+        "id": 3,
+        "question": "JSX stands for?",
+        "options": [
+            "JavaScript XML",
+            "Java Syntax Extension",
+            "JSON Extra",
+            "JavaScript Extension"
+        ],
+        "answer": "JavaScript XML"
+    },
+    {
+        "id": 4,
+        "question": "Which command is used to create a new React app?",
+        "options": [
+            "npm start",
+            "npx create-react-app myApp",
+            "npm install react",
+            "npm init react-app"
+        ],
+        "answer": "npx create-react-app myApp"
+    },
+    {
+        "id": 5,
+        "question": "What does a React component return?",
+        "options": [
+            "HTML",
+            "CSS",
+            "JSX",
+            "Database"
+        ],
+        "answer": "JSX"
+    }
+]
+
+
